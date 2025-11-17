@@ -1,0 +1,7 @@
+mavros/mavros_extras
+/home/sqc/catkin_ws/devel/.private/mavros_extras/share/mavros_extras/cmake/mavros_extrasConfig.cmake /home/sqc/catkin_ws/devel/share/mavros_extras/cmake/mavros_extrasConfig.cmake
+/home/sqc/catkin_ws/devel/.private/mavros_extras/share/mavros_extras/cmake/mavros_extrasConfig-version.cmake /home/sqc/catkin_ws/devel/share/mavros_extras/cmake/mavros_extrasConfig-version.cmake
+/home/sqc/catkin_ws/devel/.private/mavros_extras/lib/libmavros_extras.so /home/sqc/catkin_ws/devel/lib/libmavros_extras.so
+/home/sqc/catkin_ws/devel/.private/mavros_extras/lib/pkgconfig/mavros_extras.pc /home/sqc/catkin_ws/devel/lib/pkgconfig/mavros_extras.pc
+/home/sqc/catkin_ws/devel/.private/mavros_extras/lib/mavros_extras/visualization /home/sqc/catkin_ws/devel/lib/mavros_extras/visualization
+/home/sqc/catkin_ws/devel/.private/mavros_extras/lib/mavros_extras/servo_state_publisher /home/sqc/catkin_ws/devel/lib/mavros_extras/servo_state_publisher
